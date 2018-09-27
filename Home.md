@@ -18,7 +18,7 @@ bokehtest.exe : libbokeh testing program with FLTK-1.3.4-2-ts, ver 0.1.5.28
 - Processing bokeh effect ... done ( 1 ) in 16172 ms.
 - Writing : testimgs/dirty_night_bokeh.png ... Done.
 ```
-## version 0.1.7.32
+## version 0.1.7.31
 * Using OpenMP tasking and shared with improved scheduling.
 ```
 ❯ bin/bokehtest.exe testimgs/dirty_night.jpg testimgs/omask.png
